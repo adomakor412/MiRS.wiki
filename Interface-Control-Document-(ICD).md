@@ -13,6 +13,9 @@ September 30, 2014
 * Appendices - Acronyms (A), naming conventions (B), references (C), and software (D).
 
 2. Scope
+* MiRS is end-to-end
+* MiRS generates geophysical products
+* MiRS optimally and simultaneously retrieves surface and atmospheric state parameters in all weather conditions
 
 3. MiRS System Overview
     + Main Processes and Data Flow
