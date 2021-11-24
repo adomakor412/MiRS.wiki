@@ -2,6 +2,11 @@ Welcome to the MiRS wiki!
 
 # MiRS Manual
 ## MIRS-UM-01 August 30, 2016
+
+1.0 How to Use this Manual
+2.0 Introduction 
+3.0 Algorithm Description ......................................................................................... 22 
+
  
 1.
 
