@@ -10,17 +10,43 @@ Welcome to the MiRS wiki!
 
 2.0 Introduction 
 
+>
+
 3.0 Algorithm Description
+
+>
+
+
 
 4.0 MIRS Input Files
 
+>
+
+
+
 5.0 MIRS Output File
+
+>
+
+
 
 6.0 Products Validation and Accuracy
 
+>
+
+
+
 7.0 MIRS Products Dissemination
 
+>
+
+
+
 8.0 MIRS Software Implementation Procedure
+
+>
+
+
 
  
 1.
